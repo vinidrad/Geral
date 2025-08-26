@@ -1,0 +1,6 @@
+SENAI
+Autor: Vinícius Andrade
+algoritmo: site sobre cidades de Sergipe
+
+Site: Cidades de Sergipe
+Na página principal, será visto uma apresentação geral.
